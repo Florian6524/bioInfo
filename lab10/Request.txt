@@ -1,0 +1,12 @@
+Implement the method discussed in the course 10 on markov chains. 2 sequences, compute the transition matrix for each sequence and integrate the 2 matrices in one log-likelyhood matrix
+
+s1 = ACGTATCGATTCGATATCATACACGTAT
+s2 = ACGTAATCCTATCTTACTATTCTACTCAGTCCC
+
+trasition formula: Tr_AT = counts(AT) / counts(A)
+
+formula for LLM = log2 (observed/expected)
+
+observed = matrix from s1
+expected = matrix from s2
+
